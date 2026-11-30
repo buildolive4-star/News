@@ -1,0 +1,6 @@
+{
+  "name": "AI News",
+  "description": "AI News user panel app matching the clean light-mode editorial UI with live Google News RSS integration, breaking news wire, trending leaderboard, 15 category channels, smart search, bookmarks, audio reader, notifications, profile, and settings.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
